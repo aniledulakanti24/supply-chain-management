@@ -1,0 +1,6 @@
+{
+  "name": "production-management-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production Management System Monorepo"
+}
